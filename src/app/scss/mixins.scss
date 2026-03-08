@@ -1,0 +1,13 @@
+/* ========================================================= */
+/* _mixins.scss: МІКСІНИ (ВИПРАВЛЕНО) */
+/* ========================================================= */
+@use 'config';
+
+// ✅ ВИМОГА 3: Створення міксіна
+@mixin section-title-style {
+    color: config.$primary-color;
+    // ✅ ВИМОГА 4: Математична операція (виправлено)
+    font-size: calc(1.5rem + 2px);
+    text-transform: uppercase;
+    margin-bottom: config.$header-margin-bottom;
+}
