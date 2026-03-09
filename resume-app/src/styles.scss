@@ -1,0 +1,26 @@
+/* Змінні (з _config.scss) */
+:root {
+    --primary-color: #2b7a78;
+    --secondary-color: #3aafa9;
+    --dark-color: #17252a;
+    --light-color: #def2f1;
+    --transition-speed: 0.3s;
+    --circle-size: 100px;
+    --border-thickness: 10px;
+    --progress-color: #f75c03;
+}
+
+/* Глобальні стилі */
+.container {
+    max-width: 1000px;
+}
+
+.content {
+    background: white;
+    min-height: 85vh;
+}
+
+/* Невидимі теги для коректної сітки Bootstrap в Angular */
+app-sidebar, app-main-content {
+    display: contents;
+}

@@ -1,0 +1,89 @@
+:host {
+    --primary-color: #0d6efd;
+    --secondary-color: #e9ecef;
+    --dark-color: #212529;
+    --transition-speed: 0.3s;
+    --circle-size: 80px;
+    --border-thickness: 8px;
+    --progress-color: #fd7e14;
+}
+
+/* 2. СТИЛІ ПРАВОЇ КОЛОНКИ (Без зайвого класу .right) */
+.header_title {
+    color: var(--primary-color) !important;
+}
+.header__text {
+    color: var(--dark-color) !important;
+}
+.left_title {
+    color: var(--dark-color);
+    font-weight: 700;
+    border-bottom: 2px solid var(--secondary-color);
+}
+
+/* 🔥 АНІМАЦІЯ КАРТОК ПРИ НАВЕДЕННІ (Повертаємо підстрибування) 🔥 */
+.education_card, ::ng-deep .experience_card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+.education_card:hover, ::ng-deep .experience_card:hover {
+    transform: translateY(-5px); /* Картка піднімається вгору */
+    box-shadow: 0 0.5rem 1rem rgba(13, 110, 253, 0.25) !important; /* З'являється красива тінь */
+}
+
+/* КРУЖЕЧКИ ЕКСПЕРТИЗИ */
+.expertise__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.circular-progress {
+    position: relative;
+    height: var(--circle-size);
+    width: var(--circle-size);
+    border-radius: 50%;
+    background: conic-gradient(var(--progress-color) var(--p), #e0e0e0 0deg);
+    display: grid;
+    place-items: center;
+    margin-bottom: 0.5rem;
+}
+.circular-progress::before {
+    content: "";
+    position: absolute;
+    height: calc(var(--circle-size) - 2 * var(--border-thickness));
+    width: calc(var(--circle-size) - 2 * var(--border-thickness));
+    background-color: white;
+    border-radius: 50%;
+}
+.circular-progress .text-content {
+    position: absolute;
+    z-index: 1;
+    font-size: 0.75rem;
+    line-height: 1.2;
+    padding: 10px;
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+/* АНІМАЦІЯ ЗГОРТАННЯ / РОЗГОРТАННЯ (Кнопки) */
+.roll-block {
+    max-height: 1000px;
+    overflow: hidden;
+    transition: max-height var(--transition-speed) ease-in-out, opacity var(--transition-speed) ease-in-out;
+    opacity: 1;
+}
+.roll-block.is-closed {
+    max-height: 0;
+    opacity: 0;
+    margin-bottom: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+.toggle-icon {
+    cursor: pointer;
+    transition: transform var(--transition-speed);
+}
+.d-flex.cursor-pointer {
+    cursor: pointer;
+}

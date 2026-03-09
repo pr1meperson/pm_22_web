@@ -1,0 +1,60 @@
+/* 1. СТИЛІ ЛІВОГО САЙДБАРУ */
+.left {
+    background-color: var(--dark-color) !important;
+}
+.left .left_title {
+    color: var(--secondary-color);
+    border-color: var(--secondary-color) !important;
+}
+.left .photo_image {
+    border-color: var(--light-color) !important;
+    width: 100%;
+    max-width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+.left .contact_list .list-group-item {
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+.left .contact_list a.contact_card_text {
+    text-decoration: none;
+    color: var(--secondary-color) !important;
+}
+.left .contact_list a.contact_card_text:hover {
+    text-decoration: underline;
+    color: var(--primary-color) !important;
+}
+.left .hobbies_item .item_image {
+    filter: invert(100%);
+}
+.left .hobbies_item .item_text {
+    font-size: 0.9rem;
+    margin-bottom: 0;
+}
+.language_item {
+    margin-bottom: 1rem;
+}
+.language_item .progress-bar {
+    height: 5px;
+    background-color: var(--secondary-color);
+}
+.language_item .progress {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 0;
+}
+/* СТИЛІ ДЛЯ ІДЕАЛЬНО КРУГЛОГО ФОТО */
+.photo-container {
+    width: 180px;  /* Фіксований розмір контейнера */
+    height: 180px; /* Такий же розмір, щоб вийшов квадрат */
+    overflow: hidden; /* Ховаємо все, що виходить за межі кола */
+    display: flex; /* Центруємо зображення всередині */
+    justify-content: center;
+    align-items: center;
+}
+
+.photo-container .photo_image {
+    width: 100%; /* Зображення займає всю ширину */
+    height: 100%; /* Зображення займає всю висоту */
+    object-fit: cover; /* КЛЮЧОВИЙ РЯДОК: обрізає зайве, але не сплющує */
+    object-position: center; /* Центрує обрізане зображення */
+}
