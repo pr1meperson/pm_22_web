@@ -10,7 +10,7 @@ export class ResumeService {
 
   constructor(private http: HttpClient) { }
 
-  // GET-запит (Лаба 3)
+  
   getExperience(): Observable<any> {
     return this.http.get<any>(this.apiUrl).pipe(
       catchError(error => {

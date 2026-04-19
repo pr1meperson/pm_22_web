@@ -1,13 +1,13 @@
 import { Component, OnInit } from '@angular/core';
 import { ExperienceCardComponent } from '../experience-card/experience-card';
 import { ResumeService } from '../../services/resume';
-// Підключаємо інструменти для реактивних форм
+
 import { ReactiveFormsModule, FormGroup, FormControl, Validators } from '@angular/forms';
 
 @Component({
   selector: 'app-main-content',
   standalone: true,
-  // Обов'язково додаємо ReactiveFormsModule сюди!
+ 
   imports: [ExperienceCardComponent, ReactiveFormsModule], 
   templateUrl: './main-content.html',
   styleUrl: './main-content.scss'
@@ -29,7 +29,7 @@ export class MainContentComponent implements OnInit {
   isEducationOpen = true;
   isExperienceOpen = true;
 
-  // СТВОРЮЄМО РЕАКТИВНУ ФОРМУ З ВАЛІДАЦІЄЮ (Лаба 4)
+ 
   jobForm = new FormGroup({
     title: new FormControl('', [Validators.required, Validators.minLength(3)]), // Обов'язково, мін 3 символи
     company: new FormControl('', Validators.required),
